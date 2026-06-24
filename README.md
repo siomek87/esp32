@@ -1,27 +1,32 @@
 # ESP32
 
-A collection of projects, scripts and examples for **ESP32** microcontroller — from WiFi scanning to IoT.  
-Zbiór projektów, skryptów i przykładów dla mikrokontrolera **ESP32** — od skanowania WiFi po IoT.
+A collection of ESP32 mini-projects, each on its own branch.
+Zbiór mini-projektów na ESP32 — każdy w osobnym branchu.
 
 ## Projects / Projekty
 
-| Project / Projekt | Description / Opis |
-|---------|------|
-| [wifi_scan](wifi_scan/) | WiFi network scanner — lists nearby networks with RSSI, channel, encryption type, SSID / Skaner sieci WiFi — wyświetla dostępne sieci z RSSI, kanałem i typem szyfrowania |
+| Project / Projekt | Branch | Description / Opis |
+|---|---|---|
+| **WiFi Scanner** | [`wifi_scan`](https://github.com/siomek87/esp32/tree/wifi_scan) | Scans nearby WiFi networks — RSSI, channel, encryption, SSID / Skanuje sieci WiFi — RSSI, kanał, typ szyfrowania, SSID |
+
+## How to use / Jak używać
+
+```bash
+# List branches / Wyświetl wszystkie branch-e
+git branch -a
+
+# Switch to a project / Przełącz na projekt
+git checkout wifi_scan
+```
+
+Each branch contains its own `.ino` file — open in Arduino IDE and upload to ESP32.
+Każdy branch zawiera własny plik `.ino` — otwórz w Arduino IDE i wgraj na ESP32.
 
 ## Requirements / Wymagania
 
-- ESP32 (any version — DevKit, NodeMCU, etc.)
-- Arduino IDE with [ESP32 Board Package](https://github.com/espressif/arduino-esp32) installed
-- USB cable for programming
-
-## How to run / Jak uruchomić
-
-1. Open the `.ino` file in Arduino IDE / Otwórz plik `.ino` w Arduino IDE
-2. Select board: *Tools → Board → ESP32 Dev Module*
-3. Select port: *Tools → Port → COM* (or `/dev/ttyUSB0`)
-4. Click **Upload** (→)
-5. Open **Serial Monitor** (115200 baud)
+- ESP32 (DevKit, NodeMCU, etc.)
+- Arduino IDE with [ESP32 Board Package](https://github.com/espressif/arduino-esp32)
+- USB cable
 
 ## License / Licencja
 
